@@ -8,7 +8,7 @@
 - Compétences : Python, R, SQL, Power BI, Tableau, SAS
 - En recherche d'alternance Data Analyst / Data Scientist (sept. 2026)
 
-## Technologies
+## Compétences
 - Langages : Python, R, SQL, SAS
 - Outils : Power BI, Tableau, BigQuery, Git, Docker
 - Big Data : Kafka, Elasticsearch, Kibana
