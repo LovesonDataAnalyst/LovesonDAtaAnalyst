@@ -4,7 +4,7 @@
 à l'Université Sorbonne Paris Nord.
 
 ## À propos de moi
-- Passionné par la Data Science, le Machine Learning et la Business Intelligence
+- Passionné par la Data Science, le Machine Learning et la Business Intelligence 
 - Compétences : Python, R, SQL, Power BI, Tableau, SAS
 - En recherche d'alternance Data Analyst / Data Scientist (sept. 2026)
 
