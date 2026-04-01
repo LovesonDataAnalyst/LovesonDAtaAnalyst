@@ -1,16 +1,20 @@
-## Hi there 👋
+# Bonjour, je suis Loveson SAUVEUR
 
-<!--
-**LovesonDataAnalyst/LovesonDAtaAnalyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en Master Big Data, Analyse et Business Intelligence
+à l'Université Sorbonne Paris Nord.
 
-Here are some ideas to get you started:
+## À propos de moi
+- Passionné par la Data Science, le Machine Learning et la Business Intelligence
+- Compétences : Python, R, SQL, Power BI, Tableau, SAS
+- En recherche d'alternance Data Analyst / Data Scientist (sept. 2026)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+- Langages : Python, R, SQL, SAS
+- Outils : Power BI, Tableau, BigQuery, Git, Docker
+- Big Data : Kafka, Elasticsearch, Kibana
+
+## Me contacter
+- Email : lovesonsauveur59@gmail.com
+- LinkedIn : https://linkedin.com/in/Love-son-Sauveur
+
+
